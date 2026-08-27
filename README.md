@@ -1,4 +1,4 @@
-# SPL Assignment 2 – Concurrent Task Execution Engine
+# Linear Algebra Engine
 
 This project was developed as part of the **Systems Programming Laboratory (SPL)** course.
 
